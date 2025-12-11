@@ -1,0 +1,573 @@
+/* =====================================================
+   カラー設定（ここを変えるとテーマカラーが変わる）
+   例）ミント系: #8ee28a / ブルー: #3bb0ff / イエロー: #ffd447
+   ===================================================== */
+:root {
+  --theme-color: #8ee28a;       /* メインカラー */
+  --theme-color-light: #f4fff4; /* メインの薄い色 */
+  --text-main: #222222;
+  --border-gray: #e0e0e0;
+  --bg-light: #f7f7f7;
+}
+
+/* =====================================================
+   ベーススタイル
+   ===================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", system-ui, -apple-system, BlinkMacSystemFont,
+               "Helvetica Neue", Arial, sans-serif;
+  color: var(--text-main);
+  background-color: #ffffff;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.inner {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* =====================================================
+   ヘッダー
+   ===================================================== */
+.l-header {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100%;
+}
+
+.logo-text {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  font-size: 1rem;
+}
+
+.header-nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+}
+
+.header-nav a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-main);
+  transition: opacity 0.2s ease;
+}
+
+.header-nav a:hover {
+  opacity: 0.6;
+}
+
+/* デモボタン（ヘッダー右上） */
+.btn-demo {
+  background: transparent;
+  border: 2px solid var(--theme-color);
+  color: var(--theme-color);
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-demo:hover {
+  background: var(--theme-color);
+  color: #ffffff;
+}
+
+/* =====================================================
+   セクション共通
+   ===================================================== */
+.section {
+  padding: 96px 0;
+}
+
+.section-inner {
+  position: relative;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+.section-title--light {
+  color: #ffffff;
+}
+
+.section-subtitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.section-subtitle--light {
+  color: #ffffff;
+}
+
+.section-body {
+  font-size: 0.95rem;
+  margin: 0 0 24px;
+}
+
+.section-body--light {
+  color: #ffffff;
+}
+
+/* =====================================================
+   ボタン
+   ===================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+              background 0.15s ease, color 0.15s ease;
+}
+
+.btn-main {
+  background: var(--theme-color);
+  color: #ffffff;
+}
+
+.btn-main:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.btn-outline {
+  border-color: var(--text-main);
+  background: #ffffff;
+}
+
+.btn-outline:hover {
+  background: var(--text-main);
+  color: #ffffff;
+}
+
+.btn-contact {
+  background: #ffffff;
+  color: var(--text-main);
+  border: none;
+}
+
+.btn-contact:hover {
+  background: #f3f3f3;
+}
+
+.center-btn {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* =====================================================
+   ヒーロー
+   ===================================================== */
+.hero {
+  padding-top: 96px; /* fixedヘッダー分 */
+  background: var(--theme-color-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  /* 背景の斜めの帯 */
+  content: "";
+  position: absolute;
+  inset: -40% -20% auto auto;
+  background: #ffffff;
+  transform: skewY(-5deg);
+  z-index: 0;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding: 40px 0 80px;
+}
+
+.hero-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  margin: 0 0 16px;
+}
+
+.hero-lead {
+  font-size: 0.95rem;
+  margin: 0 0 24px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-demo-btn {
+  border-color: var(--theme-color);
+  color: var(--theme-color);
+}
+
+.hero-demo-btn:hover {
+  background: var(--theme-color);
+  color: #ffffff;
+}
+
+.hero-visual {
+  justify-self: center;
+}
+
+/* イラストのダミー枠（後で<img>に差し替える） */
+.image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 2px dashed rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: #999999;
+}
+
+/* =====================================================
+   CONCEPT
+   ===================================================== */
+.concept {
+  background: #ffffff;
+}
+
+.concept-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 48px;
+  align-items: center;
+}
+
+/* =====================================================
+   POINT
+   ===================================================== */
+.point {
+  background: var(--bg-light);
+}
+
+.point-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  margin-top: 32px;
+  margin-bottom: 48px;
+}
+
+/* ★ POINTカード：auto-fill なので、増やしても
+   自動で下に折り返して並んでくれる */
+.point-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.point-card {
+  border-radius: 18px;
+  border: 1px solid var(--border-gray);
+  padding: 24px;
+  background: #ffffff;
+}
+
+.point-card-title {
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  margin: 0 0 8px;
+}
+
+.point-card-heading {
+  font-size: 1rem;
+  margin: 0 0 8px;
+}
+
+.point-card-body {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* =====================================================
+   SERVICE
+   ===================================================== */
+.service {
+  background: #ffffff;
+}
+
+.service-inner {
+  gap: 40px;
+}
+
+.service-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.service-block--reverse {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+}
+
+.service-block--reverse .service-text {
+  order: 2;
+}
+
+.service-block--reverse .service-visual {
+  order: 1;
+}
+
+.service-heading {
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+
+/* =====================================================
+   CASES
+   ===================================================== */
+.cases {
+  background: var(--bg-light);
+}
+
+.case-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.case-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid var(--border-gray);
+}
+
+.case-title {
+  font-size: 1rem;
+  margin: 0 0 12px;
+}
+
+.case-body {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.case-visual {
+  margin-bottom: 16px;
+}
+
+/* CASEカード用のイラストは少し小さめに */
+.image-placeholder--case {
+  aspect-ratio: 3 / 2;
+}
+
+/* =====================================================
+   NEWS
+   ===================================================== */
+.news {
+  background: #ffffff;
+}
+
+.news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news-item {
+  display: flex;
+  justify-content: space-between; /* 左右に振り分ける */
+  padding: 8px 0;
+  border-bottom: 1px solid #eee; /* 下線（好み） */
+}
+
+.news-date {
+  font-weight: 600;
+  flex: 1;  /* 左の幅を揃える */
+}
+
+.news-text {
+  flex: 1;  /* 右の幅を揃える */
+  text-align: right; /* 右端揃え */
+}
+
+/* =====================================================
+   CONTACT
+   ===================================================== */
+.contact {
+  background: var(--theme-color);
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.contact-visual .image-placeholder {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+}
+
+.contact-box {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 24px;
+  padding: 32px 24px;
+  color: #ffffff;
+}
+
+.contact-tel {
+  font-size: 0.95rem;
+  margin: 0 0 24px;
+}
+
+/* =====================================================
+   フッター
+   ===================================================== */
+.l-footer {
+  background: #222222;
+  color: #ffffff;
+  padding: 24px 0;
+  font-size: 0.8rem;
+}
+
+.footer-inner {
+  text-align: center;
+}
+
+.footer-company {
+  margin: 0 0 4px;
+}
+
+.footer-address {
+  margin: 0 0 8px;
+}
+
+.footer-copy {
+  margin: 0;
+}
+
+/* =====================================================
+   レスポンシブ
+   ===================================================== */
+@media (max-width: 900px) {
+  .header-inner {
+    justify-content: space-between;
+  }
+
+  .header-nav {
+    display: none; /* スマホでは目次は非表示（必要なら後でハンバーガー対応） */
+  }
+
+  .btn-demo {
+    display: none;
+  }
+
+  .hero-inner,
+  .concept-inner,
+  .point-main,
+  .service-block,
+  .service-block--reverse,
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .service-block--reverse .service-text,
+  .service-block--reverse .service-visual {
+    order: initial;
+  }
+
+  .hero {
+    padding-bottom: 64px;
+  }
+
+  .hero-inner {
+    padding-top: 24px;
+  }
+
+  .hero-visual {
+    order: -1; /* スマホではイラストを先に表示 */
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .case-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .news-item {
+    flex-direction: column;
+  }
+
+  .contact-box {
+    padding: 24px 20px;
+  }
+}

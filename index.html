@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>空き教室管理アプリ | CLASS FLOW</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 日本語用フォント（好みで変えてOK） -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- 自分のCSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="top"></div>  <!-- ← ここを追加 -->
+  <!-- ================================================
+       ヘッダー（ロゴ + 目次ナビ + デモボタン）
+       ================================================ -->
+  <header class="l-header">
+    <div class="inner header-inner">
+
+  <div class="logo">
+    <!-- ロゴ画像を使いたい場合は、下のコメントアウトを外して差し替え -->
+    <!-- <img src="img/logo.png" alt="アプリロゴ"> -->
+    <a href="#top" class="logo-text">CLASS FLOW</a>
+  </div>
+
+      <!-- ナビゲーション（ページ内の各セクションへ飛ぶ目次） -->
+      <nav class="header-nav">
+        <a href="#concept">コンセプト</a>
+        <a href="#point">ポイント</a>
+        <a href="#service">サービス</a>
+        <a href="#cases">事例</a>
+        <a href="#contact">フィードバック</a>
+      </nav>
+
+      <!-- デモサイトへのボタン（URLを自分のデモに変更してOK） -->
+      <a href="https://d47rwj4fgg-ctrl.github.io/silver-invention/" target="_blank" class="btn btn-demo">デモを見る</a>
+    </div>
+  </header>
+
+  <!-- ================================================
+       HERO（ファーストビュー）
+       ================================================ -->
+  <section class="hero">
+    <div class="inner hero-inner">
+      <div class="hero-text">
+        <p class="hero-label">No more wandering.</p>
+        <h1 class="hero-title">
+          空き教室、<br>
+          探す時間をゼロに。
+        </h1>
+        <p class="hero-lead">
+          センサーで「今」の混雑状況を可視化。<br>
+          階ごとのサイドバー、タイムライン、見取り図まで。<br>
+          もう、キャンパスで迷子にならない空き教室管理アプリです。
+        </p>
+        <div class="hero-buttons">
+          <!-- メインCTA -->
+          <a href="#contact" class="btn btn-main">デモのコメントを送る</a>
+          <!-- デモサイトへ直接飛ぶボタン -->
+          <a href="https://d47rwj4fgg-ctrl.github.io/silver-invention/" target="_blank" class="btn btn-outline hero-demo-btn">
+            デモサイトを見る
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- ▼ヒーローイラストを入れる場所 -----------------------------
+             例：<img src="img/hero-illust.png" alt="アプリを使う学生のイラスト">
+        ----------------------------------------------------------------- -->
+        <img src="17350.png" alt="アプリのイラスト" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONCEPT
+       ================================================ -->
+  <section class="section concept" id="concept">
+    <div class="inner concept-inner">
+      <div class="concept-visual">
+        <!-- ▼コンセプト用イラスト -------------------------------
+             例：<img src="img/concept-illust.png" alt="教室とセンサーのイラスト">
+        ----------------------------------------------------------- -->
+        <img src="12178_color.png" alt="コンセプト説明用イラスト" class="concept-image">
+      </div>
+
+      <div class="concept-text">
+        <h2 class="section-title">CONCEPT</h2>
+        <p class="section-subtitle">「どこ空いてる？」を、<br>一瞬で解決する。</p>
+        <p class="section-body">
+          自習したい、ゼミの打ち合わせをしたい、グループワークの話し合いをしたい。<br>
+          でも、空き教室を探してキャンパスをぐるぐる歩き回るのは、もう昔の話。<br><br>
+          このアプリは、教室のセンサー情報と時間割データを掛け合わせ、<br>
+          「今空いている場所」と「これから空く場所」をまとめて可視化します。<br>
+          さらに、階別サイドバーや教室のフロアマップで、<br>
+          初めてのキャンパスでも迷わずたどり着ける新しいナビ体験を提供します。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       POINT（機能紹介を大きくドーンと）
+       ================================================ -->
+  <section class="section point" id="point">
+    <div class="inner section-inner">
+      <h2 class="section-title">POINT</h2>
+      <p class="section-subtitle">空き教室管理を、ここまでやる。</p>
+
+      <div class="point-main">
+        <div class="point-visual">
+          <!-- ▼POINTメインのイラスト -----------------------------
+               例：<img src="img/point-main.png" alt="アプリ画面のイラスト">
+          --------------------------------------------------------- -->
+          <img src="2025-12-11 10.44.59.png".png" alt="メイン機能のイラスト" class="point-image">
+        </div>
+        <div class="point-text">
+          <p class="section-body">
+            「空いているかどうか」だけじゃなく、<br>
+            「どれくらい人がいるか」「どんな設備があるか」まで、<br>
+            すべてを一つの画面に集約しました。<br><br>
+            実際のキャンパスライフから欲しい機能を考えました。<br>
+            細かいところまでこだわった設計です。
+          </p>
+          <a href="#service" class="btn btn-main">アプリの使い方を見る</a>
+        </div>
+      </div>
+
+      <!-- POINTカード
+           ★ ここに続きをどんどん足していけば、下に自動で並んでくれます
+      -->
+      <div class="point-cards">
+        <article class="point-card">
+          <h3 class="point-card-title">POINT / 01</h3>
+          <h4 class="point-card-heading">リアルタイム人数をセンサーで可視化</h4>
+          <p class="point-card-body">
+            教室ごとのセンサーが「今、何人いるか」を常に計測。<br>
+            混雑度が色で分かるので、静かな教室もすぐに見つかります。
+          </p>
+        </article>
+
+        <article class="point-card">
+          <h3 class="point-card-title">POINT / 02</h3>
+          <h4 class="point-card-heading">階ごとのサイドバーでワンタップ移動</h4>
+          <p class="point-card-body">
+            左側のサイドバーから、1階・2階・3階…と瞬時に切り替え。<br>
+            「このフロアだけ見たい」ニーズに一発で応えます。
+          </p>
+        </article>
+
+        <article class="point-card">
+          <h3 class="point-card-title">POINT / 03</h3>
+          <h4 class="point-card-heading">タイムラインで「今」と「これから」を確認</h4>
+          <p class="point-card-body">
+            各教室の予定をタイムラインで表示。<br>
+            「この後2コマ分空いてる」など、先の予定まで一目で把握できます。
+          </p>
+        </article>
+
+        <article class="point-card">
+          <h3 class="point-card-title">POINT / 04</h3>
+          <h4 class="point-card-heading">設備情報もタグで一目表示</h4>
+          <p class="point-card-body">
+            プロジェクター・ホワイトボード・コンセントなど、<br>
+            教室ごとの設備をタグで表示。用途に合う部屋だけすぐ絞り込み。
+          </p>
+        </article>
+
+        <article class="point-card">
+          <h3 class="point-card-title">POINT / 05</h3>
+          <h4 class="point-card-heading">フロアマップで迷わないキャンパスマップ</h4>
+          <p class="point-card-body">
+            階ごとにフロアマップを表示。<br>
+            「教室は分かったけど場所が分からない」を、地図で解決します。
+          </p>
+        </article>
+
+        <article class="point-card">
+          <h3 class="point-card-title">POINT / 06</h3>
+          <h4 class="point-card-heading">検索バーで欲しい教室にジャンプ</h4>
+          <p class="point-card-body">
+            教室名・設備・人数などから検索可能。<br>
+            条件にぴったりの教室へ一瞬でジャンプできます。
+          </p>
+        </article>
+
+        <!-- ▼この下に POINT / 07, 08 ... と自由に増やしてOK -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+     SERVICE（1・2・6の3つだけ）
+     ================================================ -->
+<section class="section service" id="service">
+  <div class="inner service-inner">
+    <h2 class="section-title">SERVICE</h2>
+    <p class="section-subtitle">“使うたびに時間が浮く” 学内ナビへ。</p>
+
+    <!-- SERVICE 01 -->
+    <div class="service-block">
+      <div class="service-text">
+        <h3 class="service-heading">01. 空き教室が「探す」から「見える」に変わる</h3>
+        <p class="section-body">
+          アプリを開くと、今空いている教室が一覧で表示されます。<br>
+          混雑状況は色で確認できるので、図書館や校舎の中を歩き回らなくても、<br>
+          その場で「どこに行けばいいか」がすぐに判断できます。
+        </p>
+      </div>
+      <div class="service-visual">
+        <!-- ▼SERVICE 01 用イラスト -------------------------------
+             例：空き教室一覧画面・マップのイラストなど
+             <img src="img/service-01.png" alt="空き教室一覧のイラスト">
+        -------------------------------------------------------- -->
+        <img src="スクショ1.png" alt="サービス1のイラスト" class="service-image">
+      </div>
+    </div>
+
+    <!-- SERVICE 02 -->
+    <div class="service-block service-block--reverse">
+      <div class="service-text">
+        <h3 class="service-heading">02. 目的に合わせて“ちょうどいい教室”を選べる</h3>
+        <p class="section-body">
+          「静かに一人で勉強したい」「ホワイトボードを使って話し合いたい」など、<br>
+          自習・グループワーク・発表練習といった目的に合わせて教室を絞り込めます。<br>
+          設備（プロジェクター・電源・ホワイトボード）や人数条件からも検索できるので、<br>
+          そのときのスタイルに合ったスペースをすぐに見つけられます。
+        </p>
+      </div>
+      <div class="service-visual">
+        <!-- ▼SERVICE 02 用イラスト -------------------------------
+             例：検索フィルタやタグで絞り込んでいるイラストなど
+             <img src="img/service-02.png" alt="条件で教室を絞り込むイラスト">
+        -------------------------------------------------------- -->
+        <img src="スクショ2.png" alt="サービス2のイラスト" class="service-image">
+      </div>
+    </div>
+
+    <!-- SERVICE 03（もともとの「6. 自動更新」をここに） -->
+    <div class="service-block">
+      <div class="service-text">
+        <h3 class="service-heading">03. センサー連携で“勝手に最新化”される</h3>
+        <p class="section-body">
+          利用人数や混雑度、空き状況はセンサーと時間割データから自動で更新されます。<br>
+          管理者が手動で予約状況を書き換える必要はありません。<br>
+          学生も教職員も、いつ開いても最新の情報が見られるので、<br>
+          導入後の運用コストをほとんどかけずに使い続けることができます。
+        </p>
+      </div>
+      <div class="service-visual">
+        <!-- ▼SERVICE 03 用イラスト -------------------------------
+             例：センサーとクラウドがつながっているイラストなど
+             <img src="img/service-03.png" alt="自動更新されるイラスト">
+        -------------------------------------------------------- -->
+        <img src="スクショ3.png" alt="サービス3のイラスト" class="service-image">
+      </div>
+    </div>
+
+    <div class="center-btn">
+      <a href="#contact" class="btn btn-main">アプリについて質問する</a>
+    </div>
+  </div>
+</section>
+
+  <!-- ================================================
+     CASES（図書館・自習室・学食）
+     ================================================ -->
+<section class="section cases" id="cases">
+  <div class="inner section-inner">
+    <h2 class="section-title">CASES</h2>
+    <p class="section-subtitle">キャンパス内での活用例</p>
+
+    <div class="case-cards">
+      <!-- CASE 01 : 図書館 -->
+      <article class="case-card">
+        <div class="case-visual">
+          <!-- ▼図書館のイラスト ----------------------------------
+               例：本棚や静かな席のイラスト
+               <img src="img/case-library.png" alt="図書館のイラスト">
+          ------------------------------------------------------- -->
+          <img src="図書館.jpg" alt="図書館のイラスト">
+        </div>
+        <h3 class="case-title">CASE 01 : 図書館</h3>
+        <p class="case-body">
+          静かな席を探す時間をゼロに。<br>
+          図書館内の混雑度や空席状況をリアルタイムで可視化できるため、<br>
+          「どこが空いているかわからずウロウロする」問題を解消します。<br><br>
+          席の利用ログが蓄積されることで、混雑のピーク分析や<br>
+          レイアウト改善にも活用できます。
+        </p>
+      </article>
+
+      <!-- CASE 02 : 自習室 -->
+      <article class="case-card">
+        <div class="case-visual">
+          <!-- ▼自習室のイラスト ----------------------------------
+               例：机が並んだ自習スペースのイラスト
+               <img src="img/case-studyroom.png" alt="自習室のイラスト">
+          ------------------------------------------------------- -->
+          <img src="自習室.jpg" alt="自習室のイラスト">
+        </div>
+        <h3 class="case-title">CASE 02 : 自習室</h3>
+        <p class="case-body">
+          目的に合わせて最適な自習スペースを選べます。<br>
+          電源の有無、座席数、静音度など、必要な条件で自習室を絞り込めるため、<br>
+          授業の空き時間でもスムーズに座席確保ができます。<br><br>
+          利用率の可視化により、「使われていない時間帯」の把握や、<br>
+          最適な運用にも役立ちます
+        </p>
+      </article>
+
+      <!-- CASE 03 : 学食 -->
+      <article class="case-card">
+        <div class="case-visual">
+          <!-- ▼学食（食堂）のイラスト -----------------------------
+               例：トレイを持った学生やテーブルのイラスト
+               <img src="img/case-cafeteria.png" alt="学食のイラスト">
+          ------------------------------------------------------- -->
+          <img src="食堂.jpg" alt="学食のイラスト">
+        </div>
+        <h3 class="case-title">CASE 03 : 学食</h3>
+        <p class="case-body">
+          混雑度をリアルタイムで表示し、「並んだのに席がない」ストレスを解消します。<br>
+          ピーク前のタイミングを把握できるため、学生は空き時間に合わせて柔軟に利用でき、<br>
+          運営側も混雑緩和や回転率の向上につなげられます。
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <!-- ================================================
+       NEWS（任意）
+       ================================================ -->
+  <section class="section news" id="news">
+    <div class="inner section-inner">
+      <h2 class="section-title">MEMBERS</h2>
+      <p class="section-subtitle">自己紹介</p>
+
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">デモ作成：田渕野々香</span>
+          <span class="news-text">ゲームで培ったパソコン技術がある、意見をまとめれる</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">ランディングページ作成：吉井梨夏</span>
+          <span class="news-text">チャットgptに課金していてよく使っている</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">サポート：高橋来海と高橋雅</span>
+          <span class="news-text">吸収力がある、スポンジ並み、良い文章を考えるのが得意</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONTACT
+       ================================================ -->
+  <section class="section contact" id="contact">
+    <div class="inner contact-inner">
+      <div class="contact-visual">
+        <!-- ▼CONTACT用イラスト -----------------------------
+             例：<img src="img/contact-illust.png" alt="電話のイラスト">
+        --------------------------------------------------- -->
+        <img src="25609.png" alt="お問い合わせイラスト" class="contact-image">
+      </div>
+
+      <div class="contact-box">
+        <h2 class="section-title section-title--light">CONTACT</h2>
+        <p class="section-subtitle section-subtitle--light">メールで聞いてみる</p>
+        <p class="section-body section-body--light">
+          デモについての質問や<br>
+          アプリについてのコメントなど、<br>
+          お気軽にご連絡ください。
+        </p>
+        <p class="contact-tel">MAIL：8924115@ed.tus.ac.jp</p>
+        <a href="mailto:8924115@ed.tus.ac.jp" class="btn btn-contact">メールを送る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       フッター
+       ================================================ -->
+  <footer class="l-footer">
+    <div class="inner footer-inner">
+      <p class="footer-company">CLASS FLOW PROJECT</p>
+      <p class="footer-address">東京理科大学 国際デザイン経営学科</p>
+      <p class="footer-copy">© 2025 CLASS FLOW PROJECT</p>
+    </div>
+  </footer>
+
+</body>
+</html>
